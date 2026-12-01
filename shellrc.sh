@@ -60,6 +60,7 @@ load-component fonts
 load-component gcc
 load-component git
 load-component go
+load-component java
 load-component konsole
 load-component less
 load-component ls
@@ -79,4 +80,3 @@ load-component yakuake
 # Run registered initialization hooks
 shellrc-exit
 unset -f load-component
-

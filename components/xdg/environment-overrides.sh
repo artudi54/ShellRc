@@ -46,9 +46,6 @@ export GTK2_RC_FILES="$XDG_CONFIG_HOME"/gtk-2.0/gtkrc
 export IPYTHONDIR="$XDG_CONFIG_HOME"/jupyter
 export JUPYTER_CONFIG_DIR="$XDG_CONFIG_HOME"/jupyter
 
-# Java
-export _JAVA_OPTIONS=-Djava.util.prefs.userRoot="$XDG_CONFIG_HOME"/java
-
 # KDE4
 export KDEHOME="$XDG_CONFIG_HOME"/kde
 
@@ -98,3 +95,6 @@ export PYLINTHOME="$XDG_CACHE_HOME"/pylint
 
 # TeamSpeak3
 export TS3_CONFIG_DIR="$XDG_CONFIG_HOME"/ts3client
+
+# VSCode
+export VSCODE_EXTENSIONS="$XDG_CONFIG_HOME/Code/extensions"
