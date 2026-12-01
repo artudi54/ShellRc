@@ -20,6 +20,9 @@ export CDDB_PATH="$XDG_DATA_HOME"/cddb
 # Claude Code
 export CLAUDE_CONFIG_DIR="$XDG_CONFIG_HOME"/claude
 
+# Codex
+export CODEX_HOME="$XDG_CONFIG_HOME"/codex
+
 # Dart
 export PUB_CACHE="$XDG_CACHE_HOME"/pub-cache
 
